@@ -1,0 +1,18 @@
+
+{
+    "name": "METAR Mini with Non-inverted Display",
+    "version": "4.5.1",
+    "new_install_prompt_erase": true,
+    "new_install_improv_wait_time": 0,
+    "builds": [
+        {
+            "chipFamily": "ESP32",
+            "parts": [
+                {
+                    "path": "METAR_Mini.ino.merged.bin",
+                    "offset": 0
+                }
+            ]
+        }
+    ]
+}
